@@ -1,0 +1,228 @@
+{
+  "trained_at": "2026-12-09T17:55:52.336075+00:00",
+  "algorithm": "TF-IDF (1-2 grams) + Logistic Regression",
+  "data_note": "Synthetic sample data generated from templates; not real government complaints.",
+  "labels": [
+    "Drainage and Sewerage",
+    "Garbage and Sanitation",
+    "Other Infrastructure",
+    "Road Damage",
+    "Streetlight",
+    "Water Supply"
+  ],
+  "training_rows": 968,
+  "synthetic_holdout_test": {
+    "samples": 194,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "classification_report": {
+      "Drainage and Sewerage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "Garbage and Sanitation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "Other Infrastructure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "Road Damage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "Streetlight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 34.0
+      },
+      "Water Supply": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 32.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 194.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 194.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        32,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ]
+  },
+  "synthetic_5fold_cv_accuracy_mean": 0.9979,
+  "handwritten_test": {
+    "samples": 24,
+    "accuracy": 0.6667,
+    "macro_f1": 0.5795,
+    "classification_report": {
+      "Drainage and Sewerage": {
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1-score": 0.7272727272727273,
+        "support": 4.0
+      },
+      "Garbage and Sanitation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Other Infrastructure": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 4.0
+      },
+      "Road Damage": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 4.0
+      },
+      "Streetlight": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 4.0
+      },
+      "Water Supply": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6091269841269841,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5795454545454546,
+        "support": 24.0
+      },
+      "weighted avg": {
+        "precision": 0.6091269841269841,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5795454545454546,
+        "support": 24.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "caveat": "Synthetic holdout scores are optimistic because test sentences share templates with training sentences. The small handwritten test set is a harder, but still small, check."
+}
